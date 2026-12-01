@@ -4,9 +4,9 @@ console.log('Starting...')
 
 function createBot () {
     const bot = mineflayer.createBot({
-    host: "localhost",
-    port: "25565",
-    username: "24ATERNOSBOT",
+    host: "Mintsmp7.aternos.me",
+    port: "62720",
+    username: "199lyaer",
     version: false
     })
     bot.on('login', function() {
